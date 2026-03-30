@@ -1,0 +1,5 @@
+.env*
+practice.py
+.venv*
+chroma_db
+documents/guideglass.txt
